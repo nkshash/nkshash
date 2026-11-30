@@ -1,69 +1,129 @@
-# Hi there 👋
 
-Welcome to my GitHub profile! I'm Shashank Mishra, a passionate software developer with a strong interest in Software Development (SDE), Machine Learning (ML), Web Development, and Web3 projects. Here, you'll find a glimpse of my skills, experiences, and aspirations in these areas.
+# Hi there, I'm Shashank Mishra! 👋
 
-## About Me 👀
+### Quantitative Finance | Software Development | Machine Learning | Financial Technology
 
-I am presently a student studying at the Indian Institute of Technology, Guwahati. My journey in the world of technology has been incredibly exciting and rewarding. I am constantly seeking new challenges and opportunities to learn and grow.
-Here's is my website [Website](https://chic-sherbet-f73d06.netlify.app/)
-## Interests and Expertise
+I'm a graduate of **IIT Guwahati, India**, with a B.Tech in Chemical Science and Technology and a Minor in Engineering Physics. I'm interested in quantitative finance, mathematical modelling, software engineering, and data science.
 
-### Software Development (SDE) 🌱
+🌐 **Portfolio:** [Visit my portfolio](https://chic-sherbet-f73d06.netlify.app/#about)
 
-- **Languages**: Python, C, JavaScript, C++
-- **Architecture**: Scalable and maintainable software architectures
-- **Problem Solving**: Effective solutions for complex challenges
-- **DevOps**: Efficient development, testing, and deployment pipelines
+---
 
-### Machine Learning (ML) 🤖
+## 👨‍💻 About Me
 
-- **Data Analysis**: Extracting valuable insights from data
-- **Model Development**: Building and fine-tuning ML models
-- **Deep Learning**: Working with TensorFlow and PyTorch
+- 🎓 **Education:** B.Tech in Chemical Science and Technology, Minor in Engineering Physics — IIT Guwahati.
+- 💼 **Professional Experience:** Product Manager at ICICI Bank, working on unsecured lending products, education loan pricing, profitability analysis, and digital banking solutions.
+- 📈 **Quantitative Finance:** Interested in derivatives pricing, stochastic processes, financial modelling, and computational finance.
+- 💻 **Programming:** Python, C++, C, JavaScript, and SQL.
+- 🤖 **Machine Learning:** Deep learning, data analysis, predictive modelling, and AI applications.
 
-### Web Development 🕸️
+---
 
-- **Front-end**: Responsive web interfaces with HTML, CSS, and JavaScript, React, Redux, Next.js
-- **Back-end**: Server-side applications with Node.js, Python, and various frameworks
-- **Full-Stack**: Bridging front-end and back-end development
+## 🛠️ Technical Interests & Skills
 
-### Web3 Projects ⛓️
+### Quantitative Finance & Mathematical Modelling
+- Derivatives Pricing and Options Theory
+- Black–Scholes Model
+- Heston Stochastic Volatility Model
+- Monte Carlo Simulation
+- Probability and Statistics
+- Stochastic Processes and Stochastic Calculus
+- Financial Modelling and Risk Analysis
+- Numerical Methods and Computational Finance
 
-- **Smart Contracts**: Development on various blockchain platforms
-- **Decentralized Applications**: Building DApps with blockchain technology
-- **NFTs**: Projects involving non-fungible tokens and digital collectibles
-
-## Projects
-
-I have contributed to a diverse range of projects. Check out some of my notable work:
-
-- [Project 1 Name and Description](Project1Link)
-- [Project 2 Name and Description](Project2Link)
-- [Project 3 Name and Description](Project3Link)
-
-You can find more details about these projects in my portfolio.
-
-## Goals
-
-I'm always evolving and embracing new challenges. In the near future, I plan to:
-
-- Explore advancements in ML, especially in NLP and CV.
-- Dive deeper into the Web3 space, including DeFi and blockchain-based gaming.
-- Contribute to open-source projects and the developer community.
-- Stay updated with the latest tech trends to remain versatile and adaptable.
-
-## Contact
-
-I'm open to connecting, collaborating, and discussing ideas. Feel free to reach out to me via:
-
-- [Email](mailto:mishrashashank006@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/yourprofile/)
-- [GitHub](https://github.com/nkshash)
-
-Thank you for visiting my GitHub profile, and I look forward to connecting and exploring opportunities with you!
+### Programming & Software Development
+- **Languages:** Python, C++, C, MATLAB, R, JavaScript
+- **Libraries:** NumPy, pandas, SciPy, Scikit-learn, TensorFlow, PyTorch, Keras
+- **Concepts:** Object-Oriented Programming, Data Structures and Algorithms
 
 
-<!---
-nkshash/nkshash is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Machine Learning & AI
+- Data Analysis and Visualization
+- Machine Learning Model Development
+- Deep Learning and Neural Networks
+- Natural Language Processing
+- Retrieval-Augmented Generation (RAG)
+- AI-powered Applications
+
+### Web Development & Blockchain
+- **Frontend:** HTML, CSS, JavaScript, React, Redux, Next.js
+- **Backend:** Python, Flask, Node.js
+- **Databases:** MongoDB, Firebase
+- **Blockchain:** Ethereum, Web3, IPFS, Smart Contracts
+- **Other:** Socket.IO
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Heston Model – Stochastic Volatility-Based Option Pricing
+**Technologies:** Python, NumPy, Pandas, SciPy, Matplotlib
+
+- Studying and implementing the Heston stochastic volatility model using correlated stochastic differential equations.
+- Exploring Monte Carlo simulation for generating underlying asset price and variance paths.
+- Analysing stochastic volatility and the leverage effect.
+- Comparing Heston model outputs with the Black–Scholes framework.
+- Working on model validation using market option prices, implied volatility, and Greeks.
+
+🔗 [GitHub Repository](https://github.com/nkshash/Heston-Model-Stochastic-Volatility-Based-Option-Pricing)
+
+
+### 2. VITA AI – AI-Powered Healthcare Support Platform
+**Technologies:** Python, Flask, IBM watsonx Assistant, Watson ML, CNNs, RAG, MongoDB Atlas, Firebase
+
+- Developed an AI-powered healthcare support platform.
+- Integrated conversational interactions using IBM watsonx Assistant.
+- Explored CNN-based healthcare image analysis.
+- Implemented Retrieval-Augmented Generation (RAG) capabilities.
+- Used MongoDB Atlas and Firebase for backend and data management.
+
+### 3. SwanShare – Secure Decentralized File Sharing
+**Technologies:** Python, Flask, Blockchain, Cryptography, IPFS, Web3Storage, Socket.IO
+
+- Developed a decentralized file-sharing application.
+- Implemented AES and RSA encryption for secure file sharing.
+- Integrated IPFS and Web3Storage for decentralized file storage.
+- Used blockchain-based content identifiers.
+- Implemented real-time communication and multithreading.
+
+🔗 [GitHub Repository](https://github.com/Aman10-02/SwanShare)
+
+---
+
+## 💼 Professional Experience
+
+### Product Manager – ICICI Bank
+
+Working on unsecured lending products, with a focus on education loan pricing, profitability, business performance, and digital transformation.
+
+- Developed and analysed education loan pricing frameworks considering cost of funds, net interest margins, operating expenses, and credit risk.
+- Monitored portfolio profitability, pricing deviations, and business performance.
+- Contributed to education loan portfolio growth through pricing and product initiatives.
+- Prepared business requirements and functional specifications for digital lending workflows.
+- Coordinated with technology teams on development, testing, and user acceptance testing (UAT).
+- Worked on improvements across loan origination, sanction, disbursement, and servicing processes.
+
+---
+
+## 📚 Current Learning & Goals
+
+- Strengthening foundations in probability, statistics, and stochastic calculus.
+- Implementing quantitative finance models using Python.
+- Exploring stochastic volatility models and derivatives pricing.
+- Learning numerical methods and Monte Carlo simulation.
+- Applying data science and machine learning to financial market data.
+- Building practical projects in quantitative finance and financial engineering.
+
+---
+
+## 🤝 Connect With Me
+
+- 🌐 **Portfolio:** [chic-sherbet-f73d06.netlify.app](https://chic-sherbet-f73d06.netlify.app/#about)
+- 💼 **LinkedIn:** [Shashank Mishra](https://www.linkedin.com/in/shashank-mishra-54632820/)
+- 🐙 **GitHub:** [nkshash](https://github.com/nkshash)
+- 📧 **Email:** [mishrashashank006@gmail.com](mailto:mishrashashank006@gmail.com)
+
+---
+
+⭐ *Interested in quantitative finance, mathematical modelling, and building technology-driven solutions.*
+
