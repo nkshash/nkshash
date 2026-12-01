@@ -77,6 +77,9 @@ I'm a graduate of **IIT Guwahati, India**, with a B.Tech in Chemical Science and
 - Implemented Retrieval-Augmented Generation (RAG) capabilities.
 - Used MongoDB Atlas and Firebase for backend and data management.
 
+🔗 [GitHub Repository](https://github.com/Rhea-Mewadhari/Supernova_Call_for_Code)
+▶️ [Project Demonstration](https://www.youtube.com/watch?v=Xw3OYLcUsSI&t=25s)
+
 ### 3. SwanShare – Secure Decentralized File Sharing
 **Technologies:** Python, Flask, Blockchain, Cryptography, IPFS, Web3Storage, Socket.IO
 
@@ -87,6 +90,7 @@ I'm a graduate of **IIT Guwahati, India**, with a B.Tech in Chemical Science and
 - Implemented real-time communication and multithreading.
 
 🔗 [GitHub Repository](https://github.com/Aman10-02/SwanShare)
+▶️ [Project Demonstration](https://youtu.be/cjy_VOyRcQk?si=XrA0rsD6mWOH8wGr)
 
 ---
 
