@@ -96,7 +96,7 @@ I'm a graduate of **IIT Guwahati, India**, with a B.Tech in Chemical Science and
 
 ## 💼 Professional Experience
 
-##Product Manager, Education Loans (Secured and Unsecured), ICICI Bank | Jun 2024 – Jul 2026
+## Product Manager, Education Loans (Secured and Unsecured), ICICI Bank | Jun 2024 – Jul 2026
 
 Owned pricing, profitability and digital enhancements for the education loan portfolio, working with Treasury, ALM and Risk.
 
