@@ -96,16 +96,15 @@ I'm a graduate of **IIT Guwahati, India**, with a B.Tech in Chemical Science and
 
 ## 💼 Professional Experience
 
-### Product Manager – ICICI Bank
+##Product Manager, Education Loans (Secured and Unsecured), ICICI Bank | Jun 2024 – Jul 2026
 
-Working on unsecured lending products, with a focus on education loan pricing, profitability, business performance, and digital transformation.
+Owned pricing, profitability and digital enhancements for the education loan portfolio, working with Treasury, ALM and Risk.
 
-- Developed and analysed education loan pricing frameworks considering cost of funds, net interest margins, operating expenses, and credit risk.
-- Monitored portfolio profitability, pricing deviations, and business performance.
-- Contributed to education loan portfolio growth through pricing and product initiatives.
-- Prepared business requirements and functional specifications for digital lending workflows.
-- Coordinated with technology teams on development, testing, and user acceptance testing (UAT).
-- Worked on improvements across loan origination, sanction, disbursement, and servicing processes.
+- Managed pricing strategy and profitability, tracking Net Interest Margin, Cost of Funds, operating costs and Expected Credit Loss, and analysing pricing deviations.
+- Extended risk-based pricing from institute level to course and customer-segment level, using scraped course-employability data merged with internal customer data, to improve portfolio risk and ECL.
+- Contributed to portfolio growth from INR 91.61 bn to INR 115.45 bn, with PBT on average book rising from 2.85% (FY2024) to 3.10% (FY2026).
+- Led pricing and product system enhancements: translated business requirements into system changes and ran UAT across sourcing, underwriting, sanction and disbursement, cutting login-to-sanction turnaround from 5 days to 3.
+- Supported pricing rollouts, Business Rules Engine development and digital servicing enhancements, while managing RBI compliance, pricing audit observations and P&L projections.
 
 ---
 
