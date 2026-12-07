@@ -6,6 +6,7 @@
 I'm a graduate of **IIT Guwahati, India**, with a B.Tech in Chemical Science and Technology and a Minor in Engineering Physics. I'm interested in quantitative finance, mathematical modelling, software engineering, and data science.
 
 🌐 **Portfolio:** [Visit my portfolio](https://chic-sherbet-f73d06.netlify.app/#about)
+
 📑 **Articles:** [Visit my Articles](https://nkshash.github.io/Shashank-Hugo-Blog/)
 
 ---
